@@ -142,12 +142,9 @@ o consulta `PricingRulesTest`, que los verifica con un reloj fijo.
 
 ## Evidencias de funcionamiento
 
-Guarda las capturas en `docs/evidencias/` y enlázalas aquí:
+![Swagger UI](docs/evidencias/swagger.png)
 
-- [ ] Swagger UI con el botón Authorize
-- [ ] Login y vista de reservas en el frontend
-- [ ] Colección Postman con los 14 escenarios en verde
-- [ ] `mvn test` en verde
+![Frontend](docs/evidencias/frontend.png)
 
 ## Estructura
 
